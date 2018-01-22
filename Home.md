@@ -17,3 +17,13 @@ Att få token från västtrafiks api med OAuth2. Vet inte riktigt hur allt funge
 
 Nästa gång:
 Få det att fungera bättre med OAuth2 och börja med lite design på sidan så man kan navigera.
+
+# 2018-01-22
+Gick bra:
+Att hämta information från västtrafik om hållplatser och busar. 
+
+Mindre bra:
+Att få min authentication att fungera så jag fick min token, tog många försök och mycket reaserch tills jag hittade ett sätt som fungerade för mig och var lätt att använda.
+
+Nästa gång:
+Börja designa inloggning och göra så man kan få sina egna tabeller med bussar och hållplatser.
