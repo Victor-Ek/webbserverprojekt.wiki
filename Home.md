@@ -27,3 +27,13 @@ Att få min authentication att fungera så jag fick min token, tog många förs�
 
 Nästa gång:
 Börja designa inloggning och göra så man kan få sina egna tabeller med bussar och hållplatser.
+
+# 2018-01-26
+Gick bra:
+Flytta koden till en annan fil samt lagra datan man får om användaren i en databas
+
+Mindre bra:
+Att integrera captcha och att komma på logiken för hur jag ska göra om inloggningen är INTE OK!
+
+Nästa gång: 
+Jobba mer på användarens konto och val av linjer man följer
