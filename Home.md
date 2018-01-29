@@ -37,3 +37,13 @@ Att integrera captcha och att komma på logiken för hur jag ska göra om inlogg
 
 Nästa gång: 
 Jobba mer på användarens konto och val av linjer man följer
+
+# 2018-01-29
+Gick bra:
+om jag sa att säga att något gick bra skulle jag ljuga...
+
+Mindre bra:
+Allt, tog mig hela lektionen att få varenda hållplatsnamn in i min databas
+
+Nästa gång: 
+Göra det jag tänkte göra denna lektionen...
